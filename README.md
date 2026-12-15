@@ -2,6 +2,8 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2800&pause=900&color=FF7EDB&center=true&vCenter=true&width=720&height=50&lines=Ol%C3%A1%2C+eu+sou+o+Lucas+Piran;Desenvolvedor+Full+Stack;React+%C2%B7+TypeScript+%C2%B7+Java+%C2%B7+Python;AWS+Certified+Cloud+Practitioner" alt="Lucas Piran" />
 
+<img src="lucas-perfil.png" alt="Lucas Piran, bacharel em Sistemas de Informação pela FIAP" width="720" />
+
 ### Analista de Suporte e Desenvolvedor de Sistemas
 
 Fecho o ciclo inteiro: interface, API, integração e automação.  
@@ -29,7 +31,11 @@ Hoje na **TegraPharma**, em Alphaville.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,java,python,flutter,html,css,git,github,aws&perline=7" alt="TypeScript, JavaScript, React, Next.js, Node.js, Java, Python, Flutter, HTML, CSS, Git, GitHub e AWS" />
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,java,python,flutter,html,css,mysql,postgresql,mongodb,redis,git,github,aws&perline=9" alt="TypeScript, JavaScript, React, Next.js, Node.js, Java, Python, Flutter, HTML, CSS, MySQL, PostgreSQL, MongoDB, Redis, Git, GitHub e AWS" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/Zoho_CRM-C8202B?style=for-the-badge&logo=zoho&logoColor=white" alt="Zoho CRM" />
 
 </div>
 
