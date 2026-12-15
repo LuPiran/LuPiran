@@ -1,39 +1,81 @@
-## *Olá! Eu sou* **Lucas Piran** 👋
+<div align="center">
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2800&pause=900&color=FF7EDB&center=true&vCenter=true&width=720&height=50&lines=Ol%C3%A1%2C+eu+sou+o+Lucas+Piran;Desenvolvedor+Full+Stack;React+%C2%B7+TypeScript+%C2%B7+Java+%C2%B7+Python;AWS+Certified+Cloud+Practitioner" alt="Lucas Piran" />
 
+### Analista de Suporte e Desenvolvedor de Sistemas
 
+Fecho o ciclo inteiro: interface, API, integração e automação.  
+Hoje na **TegraPharma**, em Alphaville.
 
+[![Portfólio](https://img.shields.io/badge/Portfólio-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-lucas-piran.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-piran-5765951a4)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LuPiran)
+
+</div>
+
+---
+
+## Sobre mim
+
+- 💼 **TegraPharma**, desde junho de 2025. Portal do Consultor, Lead Wheel, integrações de API e automações em Python.
+- 🎓 Bacharel em **Sistemas de Informação** pela FIAP (2020–2024).
+- 🎓 Pós-graduação em **Desenvolvimento Full Stack**, também na FIAP.
+- 📚 Em curso: **MBA em Software Engineering & AI** e pós em **DevOps e Arquitetura Cloud**.
+- ☁️ **AWS Certified Cloud Practitioner**.
+- 🚀 No pessoal, construo o **NexaFlow AI**: SaaS de funcionários virtuais com IA para atendimento e processos.
+- 🗣️ Inglês intermediário.
+
+## Stack
 
 <div align="center">
-  <a href="https://github.com/LuPiran">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=LuPiran&show_icons=true&theme=synthwave&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuPiran&layout=compact&langs_count=7&theme=synthwave"/>
+
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,java,python,flutter,html,css,git,github,aws&perline=7" alt="TypeScript, JavaScript, React, Next.js, Node.js, Java, Python, Flutter, HTML, CSS, Git, GitHub e AWS" />
+
 </div>
 
+## Em destaque
 
-<div style="display: inline_block"><br>
-  <img align="center" alt="Lucas-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Lucas-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Lucas-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Lucas-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="Lucas-Kotlin" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg">
-  <img align="center" alt="Lucas-Flutter" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg">
-  <img align="center" alt="Lucas-Kotlin" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg">
+<div align="center">
+  <a href="https://portfolio-lucas-piran.vercel.app/">
+    <img height="140" src="https://github-readme-stats.vercel.app/api/pin/?username=LuPiran&repo=portfolio&theme=synthwave&hide_border=true" alt="Portfólio" />
+  </a>
+  <a href="https://github.com/LuPiran/pedidos-microfrontends">
+    <img height="140" src="https://github-readme-stats.vercel.app/api/pin/?username=LuPiran&repo=pedidos-microfrontends&theme=synthwave&hide_border=true" alt="Pedidos em micro frontends" />
+  </a>
+  <br/>
+  <a href="https://github.com/LuPiran/lista-de-compras">
+    <img height="140" src="https://github-readme-stats.vercel.app/api/pin/?username=LuPiran&repo=lista-de-compras&theme=synthwave&hide_border=true" alt="Lista de compras" />
+  </a>
+  <a href="https://github.com/LuPiran/Contador_Polichinelo">
+    <img height="140" src="https://github-readme-stats.vercel.app/api/pin/?username=LuPiran&repo=Contador_Polichinelo&theme=synthwave&hide_border=true" alt="Contador de polichinelos" />
+  </a>
 </div>
-  
-  ##
-<div>
-  <a href="https://instagram.com/lucas.piran" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
- 	<a href="https://www.twitch.tv/lucaspiran" target="_blank"><img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" target="_blank"></a>
- <a href="https://discord.gg/719569152322568193/719569152876216434" target="_blank"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" target="_blank"></a> 
-  <a href="https://www.linkedin.com/in/lucas-piran-5765951a4" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-  <a href="https://www.facebook.com/lucas.piran.5" target="_blank"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" target="_blank"></a> 
-  
-  ![Snake animation](https://github.com/LuPiran/LuPiran/blob/output/github-contribution-grid-snake.svg)
+
+## GitHub
+
+<div align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=LuPiran&show_icons=true&theme=synthwave&hide_border=true" alt="Estatísticas do GitHub" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuPiran&layout=compact&langs_count=7&theme=synthwave&hide_border=true" alt="Linguagens mais usadas" />
 </div>
-  
-- 🌱 Estudando Sistemas de Informação na FIAP
-- 📫 Contate-me pelo e-mail: lucas13piran@gmail.com
-- 📫 Contate-me pelo wpp: (11) 94391-1139
-  
-  
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=LuPiran&theme=synthwave&hide_border=true" alt="Sequência de contribuições" />
+</div>
+
+## Contato
+
+<div align="center">
+
+[![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lucas13piran@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5511943911139)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/lucas.piran)
+[![Twitch](https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white)](https://www.twitch.tv/lucaspiran)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-piran-5765951a4)
+
+lucas13piran@gmail.com · (11) 94391-1139
+
+</div>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/LuPiran/LuPiran/output/github-contribution-grid-snake.svg" alt="Animação da grade de contribuições" />
+</div>
