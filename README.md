@@ -31,11 +31,12 @@ Hoje na **TegraPharma**, em Alphaville.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,java,python,flutter,html,css,mysql,postgresql,mongodb,redis,git,github,aws&perline=9" alt="TypeScript, JavaScript, React, Next.js, Node.js, Java, Python, Flutter, HTML, CSS, MySQL, PostgreSQL, MongoDB, Redis, Git, GitHub e AWS" />
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,java,python,flutter,html&perline=9" alt="TypeScript, JavaScript, React, Next.js, Node.js, Java, Python, Flutter e HTML" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/Zoho_CRM-C8202B?style=for-the-badge&logo=zoho&logoColor=white" alt="Zoho CRM" />
+<img src="https://skillicons.dev/icons?i=css,mysql,postgresql,mongodb,redis,git,github,aws&perline=9" alt="CSS, MySQL, PostgreSQL, MongoDB, Redis, Git, GitHub e AWS" />
+<img src="zoho.png" height="48" alt="Zoho CRM" />
 
 </div>
 
